@@ -1,0 +1,17 @@
+[project]
+name = "hybrid-search-pg"
+version = "0.1.0"
+description = "Hybrid (full-text + pgvector) retrieval on Postgres with a small eval"
+requires-python = ">=3.10"
+dependencies = [
+    "psycopg[binary]>=3.1",
+    "pgvector>=0.2",
+    "sentence-transformers>=2.6",
+    "numpy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["hybrid"]

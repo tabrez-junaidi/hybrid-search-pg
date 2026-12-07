@@ -1,0 +1,12 @@
+{"q": "how do I add my GST number to the invoice", "relevant": ["billing-02"]}
+{"q": "card declined what happens to my account", "relevant": ["billing-03"]}
+{"q": "forgot my password link not working", "relevant": ["auth-01"]}
+{"q": "can we use okta login", "relevant": ["auth-02"]}
+{"q": "is sms otp supported", "relevant": ["auth-03"]}
+{"q": "combine two tickets that are the same", "relevant": ["tickets-01"]}
+{"q": "set response time targets for urgent tickets", "relevant": ["tickets-02"]}
+{"q": "getting 429 errors from the api", "relevant": ["api-01"]}
+{"q": "how to verify webhook signature", "relevant": ["api-02"]}
+{"q": "download all tickets as a spreadsheet", "relevant": ["export-01"]}
+{"q": "when does a downgrade take effect", "relevant": ["billing-01"]}
+{"q": "send replies from our own support email address", "relevant": ["tickets-03"]}

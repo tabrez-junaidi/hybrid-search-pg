@@ -1,0 +1,12 @@
+{"id": "billing-01", "title": "Changing your billing plan", "body": "You can upgrade or downgrade from Settings > Billing. Upgrades apply immediately and are prorated. Downgrades take effect at the end of the current cycle."}
+{"id": "billing-02", "title": "Invoices and GST", "body": "Monthly invoices are emailed to the account owner. To add a GSTIN to invoices, go to Settings > Billing > Tax details. Past invoices are not reissued."}
+{"id": "billing-03", "title": "Failed payments", "body": "If a card payment fails we retry three times over five days. After the third failure the workspace moves to read-only until the payment method is updated."}
+{"id": "auth-01", "title": "Resetting a password", "body": "Use the Forgot password link on the login page. The reset link expires after 30 minutes. Admins cannot see or set user passwords."}
+{"id": "auth-02", "title": "Single sign-on", "body": "SAML SSO is available on the Business plan. Supported providers include Okta, Azure AD and Google Workspace. SCIM provisioning is in beta."}
+{"id": "auth-03", "title": "Two-factor authentication", "body": "Turn on 2FA under Profile > Security. We support authenticator apps; SMS codes are not supported. Admins can enforce 2FA for the whole workspace."}
+{"id": "tickets-01", "title": "Merging duplicate tickets", "body": "Select two or more tickets from the list view and choose Merge. The oldest ticket is kept and the others are closed with a link to it."}
+{"id": "tickets-02", "title": "SLA policies", "body": "SLA policies set first response and resolution targets per priority. Breached tickets are flagged red in the queue. Business hours can be set per team."}
+{"id": "tickets-03", "title": "Email forwarding", "body": "Forward your support address to the unique inbound address shown in Channels > Email. Replies are sent from your address once the domain is verified."}
+{"id": "api-01", "title": "API rate limits", "body": "The REST API allows 600 requests per minute per workspace. Responses over the limit return HTTP 429 with a Retry-After header."}
+{"id": "api-02", "title": "Webhooks", "body": "Webhooks fire on ticket created, updated and solved events. Payloads are signed with HMAC-SHA256 using your webhook secret; verify the X-Signature header."}
+{"id": "export-01", "title": "Exporting data", "body": "Admins can export tickets and contacts as CSV from Settings > Data. Large exports are emailed as a download link that is valid for 7 days."}
